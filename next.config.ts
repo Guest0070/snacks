@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
   },
   // If hosting on a subpath like https://username.github.io/repo-name/
   // uncomment and set basePath:
-  // basePath: '/repo-name',
+  basePath: '/snacks',
 };
 
 export default nextConfig;
